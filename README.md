@@ -1,6 +1,6 @@
 # antigravity-skills
 
-Antigravity-adapted `pstack` skills, playbooks, and per-role model configuration.
+Antigravity-adapted `pstack` skills and playbooks.
 
 ## Structure
 
@@ -9,8 +9,6 @@ antigravity-skills/
 ├── plugin.json
 ├── README.md
 ├── .gitignore
-├── rules/
-│   └── pstack-models.md
 └── skills/
     └── <skill-name>/
         └── SKILL.md
@@ -18,8 +16,8 @@ antigravity-skills/
 
 ## Usage in Antigravity
 
-- **As global skills + rules**:
+- **As global skills**:
   - Copy `skills/*` into `~/.gemini/config/skills/`
-  - Copy `rules/pstack-models.md` into `~/.gemini/config/rules/`
+  - Run `/setup-pstack` to generate `~/.gemini/config/rules/pstack-models.md` for your available models.
 - **As a plugin**:
-  - Clone or copy this repository into `~/.gemini/config/plugins/antigravity-skills/` (or `.agents/plugins/antigravity-skills/` in a workspace).
+  - Clone or copy this repository into `~/.gemini/config/plugins/antigravity-skills/` (or `.agents/plugins/antigravity-skills/` in a workspace), then run `/setup-pstack`.
