@@ -2,6 +2,8 @@
 
 面向 Antigravity 适配的 `pstack` 工作流与工程原则技能集合，帮助你通过结构化的流程、多路并行探索与严格验证，写出更精简、更高质量的代码。
 
+> **来源说明**：本仓库技能源自 [cursor/plugins/pstack](https://github.com/cursor/plugins/tree/main/pstack)，在此基础上针对 Antigravity 的目录结构、全局规则与子代理工具接口进行了适配。
+
 ## 快速开始
 
 1. **配置模型与推理预算**：运行 `/setup-pstack`，根据当前可用模型生成 `~/.gemini/config/rules/pstack-models.md`。
