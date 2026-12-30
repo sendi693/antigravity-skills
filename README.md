@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/logo.png" alt="antigravity-skills logo" width="128" />
+</p>
+
 # antigravity-skills
 
 Antigravity-adapted `pstack` skills and playbooks.
@@ -6,6 +10,8 @@ Antigravity-adapted `pstack` skills and playbooks.
 
 ```text
 antigravity-skills/
+├── assets/
+│   └── logo.png
 ├── plugin.json
 ├── README.md
 ├── .gitignore
