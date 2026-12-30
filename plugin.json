@@ -1,5 +1,6 @@
 {
   "name": "antigravity-skills",
   "description": "Antigravity-adapted pstack skills and per-role model rules",
+  "logo": "assets/logo.png",
   "repository": "https://github.com/sendi693/antigravity-skills"
 }
