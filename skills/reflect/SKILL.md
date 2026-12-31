@@ -14,4 +14,4 @@ Keep a finding only if it will still hold in six months, would change what a fut
 
 Present Accepted (problem, proposal, skill), Rejected (reason) and Backlog, and wait for approval before editing any skill.
 
-Never edit a skill under `plugins/cache/`. Before approval, show its destination, `.agents/skills/<skill>/` or `~/.gemini/config/skills/<skill>/`. After approval, copy the skill folder there and edit the copy. Never open a PR or push.
+Never edit built-in or read-only plugin skills under `/opt/antigravity/`. Before approval, show its destination, `.agents/skills/<skill>/` or `~/.gemini/config/skills/<skill>/`. After approval, copy the skill folder there and edit the copy. Never open a PR or push.
