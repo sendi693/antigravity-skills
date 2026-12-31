@@ -1,6 +1,6 @@
 ---
 name: interrogate
-description: "Use for \"interrogate\", \"adversarial review\", \"multi-model review\", \"challenge this\", \"stress test this code\", \"find blind spots\", or \"tear this apart\". Adversaries try to break a change or design, and only findings proven by a run survive."
+description: "Multi-agent adversarial review where adversaries try to break a change and only run-proven findings survive. Use only when explicitly invoked as interrogate or when the user asks for an adversarial multi-agent stress test."
 disable-model-invocation: true
 ---
 

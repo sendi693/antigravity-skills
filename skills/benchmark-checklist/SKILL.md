@@ -1,7 +1,6 @@
 ---
 name: benchmark-checklist
-description: "Vet a perf measurement (limiter, tuning, limits, errors, repeatability, relevance, and whether the work happened) before you report or act on it. Use when you run a benchmark or report a speedup or regression you measured."
-disable-model-invocation: true
+description: "Vet a performance measurement (limiter, tuning, limits, errors, repeatability, end-to-end relevance, and whether the work actually ran) before reporting or acting on it. Use when running a benchmark, reporting a measured speedup or regression, or checking whether a benchmark number is valid."
 ---
 
 # Benchmark checklist
